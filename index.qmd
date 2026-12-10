@@ -8,11 +8,6 @@ We are a dedicated team of researchers committed to unraveling the intricacies o
 ```{=html}
 <div class="home-contact-band" aria-label="Affiliations and contact">
   <img class="home-contact-logo maastricht-contact-logo" src="images/maastricht-university-blue.svg" alt="Maastricht University">
-  <address>
-    Universiteitssingel 40, 6229 ER<br>
-    Maastricht,<br>
-    The Netherlands<br>
-    <a href="tel:+31433884120">T +31 43 3884 120</a>
   </address>
   <a href="https://www.exeter.ac.uk/">
     <img class="home-contact-logo" src="images/exeter-university.svg" alt="University of Exeter">
