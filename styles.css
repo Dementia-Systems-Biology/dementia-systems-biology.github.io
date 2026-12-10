@@ -90,3 +90,12 @@ h1, h2 {
 }
 
 
+.person-card img {
+  flex: 0 0 5rem;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
