@@ -1,6 +1,5 @@
 ---
 title: "![](images/DementiaSysbio.jpg){.group-mark} Dementia Systems Biology Group"
-subtitle: "Maastricht University | University of Exeter"
 ---
 
 We are a dedicated team of researchers committed to unraveling the intricacies of dementia through the lens of systems biology. Our collective efforts are geared towards understanding the underlying molecular and cellular mechanisms that drive this complex neurodegenerative condition.
