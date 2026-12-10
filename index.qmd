@@ -1,5 +1,5 @@
 ---
-title: "Dementia Systems Biology Group"
+title: "![](images/DementiaSysbio.jpg){.group-mark} Dementia Systems Biology Group"
 subtitle: "Maastricht University | University of Exeter"
 ---
 
@@ -9,10 +9,11 @@ We are a dedicated team of researchers committed to unraveling the intricacies o
 
 ```{=html}
 <div class="home-contact-band" aria-label="Affiliations and contact">
-  <img class="home-contact-logo" src="images/Logo.svg" alt="Maastricht University, MHeNS, and Dementia Systems Biology Group">
+  <img class="home-contact-logo" src="images/maastricht-university.svg" alt="Maastricht University">
   <address>
-    Universiteitssingel 40<br>
-    6229 ER Maastricht, The Netherlands<br>
+    Universiteitssingel 40, 6229 ER<br>
+    Maastricht,<br>
+    The Netherlands<br>
     <a href="tel:+31433884120">T +31 43 3884 120</a>
   </address>
   <a href="https://www.exeter.ac.uk/">
@@ -20,3 +21,4 @@ We are a dedicated team of researchers committed to unraveling the intricacies o
   </a>
 </div>
 ```
+

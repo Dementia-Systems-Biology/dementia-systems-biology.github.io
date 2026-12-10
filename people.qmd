@@ -41,6 +41,24 @@ title: "People"
     <p>PhD candidate, University of Exeter</p>
   </div>
 </div>
+<div class="person-card">
+  <div>
+    <h3>Ahmed Msuya</h3>
+    <p>Research Master’s intern</p>
+  </div>
+</div>
+<div class="person-card">
+  <div>
+    <h3>Elena Panaou</h3>
+    <p>Research Master’s intern</p>
+  </div>
+</div>
+<div class="person-card">
+  <div>
+    <h3>Raban van den Brand</h3>
+    <p>Research Master’s intern</p>
+  </div>
+</div>
 </div>
 ```
 
@@ -83,6 +101,36 @@ title: "People"
     <p>PhD graduate</p>
   </div>
 </div>
+<div class="person-card">
+  <img src="images/Zahra-Azad.jpg" alt="" loading="lazy">
+  <div>
+    <h3>Zahra Azad</h3>
+    <p>Research Master’s intern</p>
+  </div>
+</div>
+<div class="person-card">
+  <img src="images/Jarno%20Koetsier.jpg" alt="" loading="lazy">
+  <div>
+    <h3>Jarno Koetsier</h3>
+    <p>Research Master’s intern</p>
+  </div>
+</div>
+<div class="person-card">
+  <div>
+    <h3>Joshua Muller</h3>
+    <p>Research Master’s intern</p>
+  </div>
+</div>
+<div class="person-card">
+  <img src="images/Justyna%20Igras.jpg" alt="" loading="lazy">
+  <div>
+    <h3>Justyna Igras</h3>
+    <p>Research Master’s intern</p>
+  </div>
+</div>
 </div>
 ```
+
+
+
 

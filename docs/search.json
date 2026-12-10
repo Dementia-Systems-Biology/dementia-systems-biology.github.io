@@ -4,28 +4,28 @@
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "We integrate DNA methylation, microRNA, transcriptomic, and proteomic data to identify molecular changes associated with Alzheimer’s disease and related disorders."
+    "text": "We use systems biology to understand why neurodegenerative diseases vary between people, identify the molecular pathways involved, and predict who is most likely to experience cognitive decline."
   },
   {
-    "objectID": "research.html#molecular-changes-in-dementia",
-    "href": "research.html#molecular-changes-in-dementia",
+    "objectID": "research.html#molecular-subtyping-and-disease-heterogeneity",
+    "href": "research.html#molecular-subtyping-and-disease-heterogeneity",
     "title": "Research",
-    "section": "",
-    "text": "We integrate DNA methylation, microRNA, transcriptomic, and proteomic data to identify molecular changes associated with Alzheimer’s disease and related disorders."
+    "section": "Molecular subtyping and disease heterogeneity",
+    "text": "Molecular subtyping and disease heterogeneity\nWhy do people with the same diagnosis develop different symptoms? We use brain DNA methylation profiles and network analysis to identify molecular subtypes and investigate how they relate to clinical features. Our work has identified epigenomic subtypes of late-onset Alzheimer’s disease with distinct microglial signatures. We also study how DNA methylation networks relate to psychosis in Alzheimer’s disease and to neuropsychiatric and cognitive symptoms in Parkinson’s disease.\n\nEpigenomic subtypes of late-onset Alzheimer’s disease reveal distinct microglial signatures\nEpigenetic insights into neuropsychiatric and cognitive symptoms in Parkinson’s disease\nA brain DNA co-methylation network analysis of psychosis in Alzheimer’s disease"
   },
   {
-    "objectID": "research.html#cell-types-and-disease-heterogeneity",
-    "href": "research.html#cell-types-and-disease-heterogeneity",
+    "objectID": "research.html#disease-mechanisms-and-therapeutic-target-discovery",
+    "href": "research.html#disease-mechanisms-and-therapeutic-target-discovery",
     "title": "Research",
-    "section": "Cell types and disease heterogeneity",
-    "text": "Cell types and disease heterogeneity\nWe use single-cell and spatial approaches to investigate which brain cell types contribute to disease-associated changes and how these changes vary across individuals."
+    "section": "Disease mechanisms and therapeutic target discovery",
+    "text": "Disease mechanisms and therapeutic target discovery\nWe study how gene regulation changes in the brain in Alzheimer’s disease, Lewy body disease, and Huntington’s disease. By combining DNA methylation, microRNA, RNA, and protein data across brain regions and cohorts, we identify regulatory pathways and prioritize candidate therapeutic targets for experimental follow-up. We also developed CEAM to help identify the brain cell types associated with DNA methylation changes.\n\nEpigenome-wide meta-analysis of Alzheimer’s disease across the cortex\nDNA methylation associated with Lewy body pathology across brain regions and cohorts\nA large-scale multi-omics study of cortical microRNA dysregulation in Alzheimer’s disease\nDNA methylation changes in the striatum in Huntington’s disease\nCEAM, a cell-type enrichment analysis tool for brain DNA methylation data"
   },
   {
-    "objectID": "research.html#biomarkers-and-functional-genomics",
-    "href": "research.html#biomarkers-and-functional-genomics",
+    "objectID": "research.html#risk-assessment-and-prediction",
+    "href": "research.html#risk-assessment-and-prediction",
     "title": "Research",
-    "section": "Biomarkers and functional genomics",
-    "text": "Biomarkers and functional genomics\nWe study blood-based molecular markers and use experimental models to investigate mechanisms suggested by human cohort data."
+    "section": "Risk assessment and prediction",
+    "text": "Risk assessment and prediction\nWe develop molecular risk scores and machine-learning models to estimate the likelihood of cognitive decline. Our work includes a blood-based DNA methylation score for cognitive impairment and dementia, and models that use data collected at diagnosis to predict later cognitive outcomes in Parkinson’s disease.\n\nBlood-based multivariate methylation risk score for cognitive impairment and dementia\nMachine learning-based prediction of cognitive outcomes in de novo Parkinson’s disease"
   },
   {
     "objectID": "people.html",
@@ -46,21 +46,21 @@
     "href": "people.html#current-team",
     "title": "People",
     "section": "Current team",
-    "text": "Current team\n\n\n  \n  \n    Alireza Fatahian\n    PhD student, Maastricht University\n  \n\n\n  \n    Luke Weymouth\n    PhD candidate, University of Exeter\n  \n\n\n  \n  \n    Grace Thomson\n    PhD candidate, University of Exeter"
+    "text": "Current team\n\n\n  \n  \n    Alireza Fatahian\n    PhD student, Maastricht University\n  \n\n\n  \n    Luke Weymouth\n    PhD candidate, University of Exeter\n  \n\n\n  \n  \n    Grace Thomson\n    PhD candidate, University of Exeter\n  \n\n\n  \n    Ahmed Msuya\n    Research Master’s intern\n  \n\n\n  \n    Elena Panaou\n    Research Master’s intern\n  \n\n\n  \n    Raban van den Brand\n    Research Master’s intern"
   },
   {
     "objectID": "people.html#alumni",
     "href": "people.html#alumni",
     "title": "People",
     "section": "Alumni",
-    "text": "Alumni\n\n\n  \n  \n    Muhammad Ali\n    PhD graduate, Maastricht University\n  \n\n\n  \n    Rick Reijnders\n    PhD graduate, Maastricht University\n  \n\n\n  \n  \n    Valentin Laroche\n    PhD graduate, Maastricht University\n  \n\n\n  \n  \n    Joshua Harvey\n    PhD graduate, University of Exeter\n  \n\n\n  \n  \n    Giulia Pegoraro\n    PhD graduate"
+    "text": "Alumni\n\n\n  \n  \n    Muhammad Ali\n    PhD graduate, Maastricht University\n  \n\n\n  \n    Rick Reijnders\n    PhD graduate, Maastricht University\n  \n\n\n  \n  \n    Valentin Laroche\n    PhD graduate, Maastricht University\n  \n\n\n  \n  \n    Joshua Harvey\n    PhD graduate, University of Exeter\n  \n\n\n  \n  \n    Giulia Pegoraro\n    PhD graduate\n  \n\n\n  \n  \n    Zahra Azad\n    Research Master’s intern\n  \n\n\n  \n  \n    Jarno Koetsier\n    Research Master’s intern\n  \n\n\n  \n    Joshua Muller\n    Research Master’s intern\n  \n\n\n  \n  \n    Justyna Igras\n    Research Master’s intern"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Dementia Systems Biology Group",
+    "title": " Dementia Systems Biology Group",
     "section": "",
-    "text": "We are a dedicated team of researchers committed to unraveling the intricacies of dementia through the lens of systems biology. Our collective efforts are geared towards understanding the underlying molecular and cellular mechanisms that drive this complex neurodegenerative condition.\nExplore our research Meet the group\n\n  \n  \n    Universiteitssingel 40\n    6229 ER Maastricht, The Netherlands\n    T +31 43 3884 120"
+    "text": "We are a dedicated team of researchers committed to unraveling the intricacies of dementia through the lens of systems biology. Our collective efforts are geared towards understanding the underlying molecular and cellular mechanisms that drive this complex neurodegenerative condition.\nExplore our research Meet the group\n\n  \n  \n    Universiteitssingel 40, 6229 ER\n    Maastricht,\n    The Netherlands\n    T +31 43 3884 120"
   },
   {
     "objectID": "join.html",

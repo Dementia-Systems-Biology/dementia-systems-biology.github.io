@@ -90,3 +90,55 @@ h1, h2 {
 }
 
 
+.person-card img {
+  flex: 0 0 5rem;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+/* Home page title and affiliation band */
+#title-block-header .title:has(.group-mark) {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.group-mark {
+  flex: 0 0 auto;
+  width: clamp(3rem, 11vw, 5rem);
+  height: auto;
+  margin: 0;
+  border-radius: .4rem;
+}
+
+.home-contact-band {
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+}
+
+.home-contact-band address {
+  font-size: .82rem;
+  line-height: 1.45;
+}
+
+.home-contact-band > img,
+.home-contact-band > a .home-contact-logo {
+  width: 100%;
+  max-width: 13rem;
+  max-height: 5.5rem;
+}
+
+.home-contact-band > a {
+  width: 100%;
+  max-width: 13rem;
+}
+
+@media (max-width: 600px) {
+  .home-contact-band {
+    grid-template-columns: 1fr;
+  }
+}
+
