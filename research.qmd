@@ -1,0 +1,15 @@
+---
+title: "Research"
+---
+
+## Molecular changes in dementia
+
+We integrate DNA methylation, microRNA, transcriptomic, and proteomic data to identify molecular changes associated with Alzheimer's disease and related disorders.
+
+## Cell types and disease heterogeneity
+
+We use single-cell and spatial approaches to investigate which brain cell types contribute to disease-associated changes and how these changes vary across individuals.
+
+## Biomarkers and functional genomics
+
+We study blood-based molecular markers and use experimental models to investigate mechanisms suggested by human cohort data.

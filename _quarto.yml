@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Dementia Systems Biology Group"
+  navbar:
+    background: "#173d45"
+    foreground: "#ffffff"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: people.qmd
+        text: People
+      - href: publications.qmd
+        text: Publications & Tools
+      - href: join.qmd
+        text: Join Us
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: false

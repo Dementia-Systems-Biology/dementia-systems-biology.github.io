@@ -1,0 +1,9 @@
+main {
+  max-width: 52rem;
+}
+h1, h2 {
+  color: #173d45;
+}
+.quarto-title .subtitle {
+  color: #46646a;
+}
