@@ -17,7 +17,9 @@ title: "People"
 ```
 
 
-## Current team
+::: {.panel-tabset}
+
+## Current members
 
 ```{=html}
 <div class="people-grid">
@@ -29,7 +31,7 @@ title: "People"
   </div>
 </div>
 <div class="person-card">
-  <img src="images/luke-weymouth.webp" alt="" loading="lazy" onerror="this.hidden = true">
+  <img src="images/luke-weymouth.jpg" alt="" loading="lazy">
   <div>
     <h3>Luke Weymouth</h3>
     <p>PhD candidate, University of Exeter</p>
@@ -132,7 +134,6 @@ title: "People"
 </div>
 ```
 
-
-
+:::
 
 
