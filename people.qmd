@@ -2,6 +2,87 @@
 title: "People"
 ---
 
-## Ehsan Pishva, MD, PhD
+## Group lead
 
-Group lead and Assistant Professor in Psychiatry and Neuropsychology at Maastricht University.
+```{=html}
+<div class="people-grid">
+<div class="person-card">
+  <img src="images/Ehsan%20Pishva.png" alt="" loading="lazy">
+  <div>
+    <h3>Ehsan Pishva, MD, PhD</h3>
+    <p>Group lead and Assistant Professor in Psychiatry and Neuropsychology at Maastricht University.</p>
+  </div>
+</div>
+</div>
+```
+
+
+## Current team
+
+```{=html}
+<div class="people-grid">
+<div class="person-card">
+  <img src="images/Alireza%20fatahian.jpg" alt="" loading="lazy">
+  <div>
+    <h3>Alireza Fatahian</h3>
+    <p>PhD student, Maastricht University</p>
+  </div>
+</div>
+<div class="person-card">
+  <div>
+    <h3>Luke Weymouth</h3>
+    <p>PhD candidate, University of Exeter</p>
+  </div>
+</div>
+<div class="person-card">
+  <img src="https://www.dementiaresearcher.nihr.ac.uk/wp-content/uploads/2026/03/Grace-Thomson.jpg" alt="" loading="lazy">
+  <div>
+    <h3>Grace Thomson</h3>
+    <p>PhD candidate, University of Exeter</p>
+  </div>
+</div>
+</div>
+```
+
+
+## Alumni
+
+```{=html}
+<div class="people-grid">
+<div class="person-card">
+  <img src="images/Ali-Muhammed.jpg" alt="" loading="lazy">
+  <div>
+    <h3>Muhammad Ali</h3>
+    <p>PhD graduate, Maastricht University</p>
+  </div>
+</div>
+<div class="person-card">
+  <div>
+    <h3>Rick Reijnders</h3>
+    <p>PhD graduate, Maastricht University</p>
+  </div>
+</div>
+<div class="person-card">
+  <img src="images/Valentin%20Laroche.jpg" alt="" loading="lazy">
+  <div>
+    <h3>Valentin Laroche</h3>
+    <p>PhD graduate, Maastricht University</p>
+  </div>
+</div>
+<div class="person-card">
+  <img src="https://www.dementiaresearcher.nihr.ac.uk/wp-content/uploads/2022/03/Dr-Josh-Harvey.jpg" alt="" loading="lazy">
+  <div>
+    <h3>Joshua Harvey</h3>
+    <p>PhD graduate, University of Exeter</p>
+  </div>
+</div>
+<div class="person-card">
+  <img src="images/Giulia%20Pegoraro.jpg" alt="" loading="lazy">
+  <div>
+    <h3>Giulia Pegoraro</h3>
+    <p>PhD graduate</p>
+  </div>
+</div>
+</div>
+```
+

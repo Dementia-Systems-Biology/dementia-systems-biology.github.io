@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - images/
 
 website:
   title: "Dementia Systems Biology Group"
@@ -24,3 +26,4 @@ format:
     theme: flatly
     css: styles.css
     toc: false
+
