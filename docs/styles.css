@@ -142,3 +142,16 @@ h1, h2 {
   }
 }
 
+
+.home-contact-band > img.home-contact-logo,
+.home-contact-band > a .home-contact-logo {
+  width: 100%;
+  max-width: 13rem;
+  height: 5.5rem;
+  object-fit: contain;
+  object-position: center;
+}
+
+.home-contact-band > img.home-contact-logo {
+  justify-self: center;
+}
