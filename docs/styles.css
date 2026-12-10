@@ -174,7 +174,7 @@ h1, h2 {
 
 .home-contact-band {
   --university-logo-height: 3.25rem;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-columns: 1fr 1fr;
 }
 
 .home-contact-band > a {

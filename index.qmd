@@ -6,13 +6,13 @@ We are a dedicated team of researchers committed to unraveling the intricacies o
 
 
 ```{=html}
-<div class="home-contact-band" aria-label="Affiliations and contact">
+<div class="home-contact-band" aria-label="University affiliations">
   <img class="home-contact-logo maastricht-contact-logo" src="images/maastricht-university-blue.svg" alt="Maastricht University">
-  </address>
   <a href="https://www.exeter.ac.uk/">
     <img class="home-contact-logo" src="images/exeter-university.svg" alt="University of Exeter">
   </a>
 </div>
 ```
+
 
 
