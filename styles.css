@@ -172,19 +172,31 @@ h1, h2 {
   color: #e5eef7;
 }
 
-/* Give Exeter more space while preserving the original logo proportions. */
-.home-contact-band > a,
-.home-contact-band > a .home-contact-logo {
-  max-width: 26rem;
+.home-contact-band {
+  --university-logo-height: 3.25rem;
+  grid-template-columns: auto minmax(0, 1fr) auto;
 }
 
-.home-contact-band > a .home-contact-logo {
-  height: 11rem;
-  max-height: 11rem;
+.home-contact-band > a {
+  width: auto;
+  max-width: none;
 }
 
-@media (min-width: 601px) {
+.home-contact-band > img.home-contact-logo,
+.home-contact-band > a .home-contact-logo {
+  width: auto;
+  height: var(--university-logo-height);
+  max-width: none;
+  max-height: none;
+}
+
+@media (max-width: 720px) {
   .home-contact-band {
-    grid-template-columns: minmax(0, 1fr) auto minmax(0, 2fr);
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .home-contact-band > a {
+    justify-self: center;
   }
 }
