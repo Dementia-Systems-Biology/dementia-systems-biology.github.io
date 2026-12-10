@@ -10,7 +10,7 @@ title: "People"
   <img src="images/Ehsan%20Pishva.png" alt="" loading="lazy">
   <div>
     <h3>Ehsan Pishva, MD, PhD</h3>
-    <p>Group lead and Assistant Professor in Psychiatry and Neuropsychology at Maastricht University.</p>
+    <p>Group lead and Assistant Professor at Maastricht University<br>Senior honorary lecturer at University of Exeter</p>
   </div>
 </div>
 </div>
@@ -29,6 +29,7 @@ title: "People"
   </div>
 </div>
 <div class="person-card">
+  <img src="images/luke-weymouth.webp" alt="" loading="lazy" onerror="this.hidden = true">
   <div>
     <h3>Luke Weymouth</h3>
     <p>PhD candidate, University of Exeter</p>
@@ -130,6 +131,7 @@ title: "People"
 </div>
 </div>
 ```
+
 
 
 

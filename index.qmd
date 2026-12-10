@@ -5,11 +5,10 @@ subtitle: "Maastricht University | University of Exeter"
 
 We are a dedicated team of researchers committed to unraveling the intricacies of dementia through the lens of systems biology. Our collective efforts are geared towards understanding the underlying molecular and cellular mechanisms that drive this complex neurodegenerative condition.
 
-[Explore our research](research.qmd){.btn .btn-primary} [Meet the group](people.qmd){.btn .btn-outline-primary}
 
 ```{=html}
 <div class="home-contact-band" aria-label="Affiliations and contact">
-  <img class="home-contact-logo" src="https://images.seeklogo.com/logo-png/51/1/maastricht-university-logo-png_seeklogo-514521.png" alt="Maastricht University">
+  <img class="home-contact-logo maastricht-contact-logo" src="images/maastricht-university-blue.svg" alt="Maastricht University">
   <address>
     Universiteitssingel 40, 6229 ER<br>
     Maastricht,<br>
@@ -21,4 +20,5 @@ We are a dedicated team of researchers committed to unraveling the intricacies o
   </a>
 </div>
 ```
+
 
