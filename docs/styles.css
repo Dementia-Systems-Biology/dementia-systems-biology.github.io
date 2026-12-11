@@ -204,3 +204,8 @@ h1, h2 {
 .home-contact-band > a .home-contact-logo {
   height: calc(var(--university-logo-height) * 1.1);
 }
+
+.person-card .person-project {
+  margin-top: .65rem;
+  font-size: .9rem;
+}
