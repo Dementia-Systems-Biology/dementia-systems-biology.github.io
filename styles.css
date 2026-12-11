@@ -200,3 +200,7 @@ h1, h2 {
     justify-self: center;
   }
 }
+
+.home-contact-band > a .home-contact-logo {
+  height: calc(var(--university-logo-height) * 1.1);
+}

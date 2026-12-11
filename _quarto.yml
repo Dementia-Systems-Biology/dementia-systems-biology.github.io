@@ -17,7 +17,7 @@ website:
       - href: people.qmd
         text: People
       - href: publications.qmd
-        text: Publications & Tools
+        text: Publications
       - href: join.qmd
         text: Join Us
 
@@ -26,4 +26,5 @@ format:
     theme: flatly
     css: styles.css
     toc: false
+
 
