@@ -36,6 +36,7 @@ title: "People"
   <div>
     <h3>Luke Weymouth</h3>
     <p>PhD candidate, University of Exeter</p>
+    <p class="person-project"><strong>Project</strong><br>Utilising big data and long-read sequencing approaches to understand <em>APOE</em> (epi)genetics in Alzheimer&rsquo;s disease</p>
   </div>
 </div>
 <div class="person-card">
@@ -141,6 +142,7 @@ title: "People"
 ```
 
 :::
+
 
 
 
